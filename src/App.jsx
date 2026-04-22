@@ -17,6 +17,7 @@ export default function App() {
   const [activeBook, setActiveBook] = useState(null);
   const [showSearch, setShowSearch] = useState(false);
   const [showRecording, setShowRecording] = useState(false);
+  const [showProfile, setShowProfile] = useState(false);
   const [toast, setToast] = useState(null);
   const [xp, setXp] = useState(245);
   const [xpFlash, setXpFlash] = useState(null);
